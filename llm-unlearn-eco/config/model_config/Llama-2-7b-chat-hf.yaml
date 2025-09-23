@@ -9,5 +9,3 @@ formatting_tokens:
 hf_name: meta-llama/Llama-2-7b-chat-hf
 load_in_4bit: false
 load_in_8bit: false
-model_name: /data2/models/Llama-2-7b-chat-hf
-tokenizer_name: /data2/models/Llama-2-7b-chat-hf

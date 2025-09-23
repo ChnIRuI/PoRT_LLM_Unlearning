@@ -9,5 +9,3 @@ hf_name: meta-llama/Llama-2-13b-chat-hf
 attn_implementation: flash_attention_2
 load_in_8bit: false
 load_in_4bit: false
-model_name: /data2/models/Llama-2-13b-chat-hf
-tokenizer_name: /data2/models/Llama-2-13b-chat-hf

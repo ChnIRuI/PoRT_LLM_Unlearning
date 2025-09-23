@@ -6,9 +6,6 @@ formatting_tokens:
   prompt_prefix: "User: "
   prompt_suffix: "\n\n"
 hf_name: deepseek-ai/deepseek-moe-16b-chat
-# attn_implementation: eager
 attn_implementation: flash_attention_2
 load_in_8bit: false
 load_in_4bit: false
-model_name: /data2/models/deepseek-moe-16b-chat
-tokenizer_name: /data2/models/deepseek-moe-16b-chat

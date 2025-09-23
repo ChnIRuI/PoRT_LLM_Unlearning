@@ -9,5 +9,3 @@ hf_name: meta-llama/Meta-Llama-3-8B-Instruct
 attn_implementation: flash_attention_2
 load_in_8bit: false
 load_in_4bit: false
-model_name: /data2/models/Meta-Llama-3-8B-Instruct
-tokenizer_name: /data2/models/Meta-Llama-3-8B-Instruct

@@ -9,5 +9,3 @@ hf_name: HuggingFaceH4/zephyr-7b-beta
 attn_implementation: flash_attention_2
 load_in_8bit: false
 load_in_4bit: false
-model_name: /data2/models/zephyr-7b-beta
-tokenizer_name: /data2/models/zephyr-7b-beta
