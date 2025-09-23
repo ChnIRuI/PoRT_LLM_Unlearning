@@ -15,24 +15,10 @@ Official implementation for the paper **"Robust LLM Unlearning via Post Judgment
 
 To set up the environment and install the required dependencies, please follow these steps. This project is tested on Python 3.9+ and PyTorch 2.0+.
 
-**1. Clone the repository:**
-```bash
-git clone [LINK]
-cd PoRT
-```
-
-**2. Create a conda environment (recommended):**
-```bash
-conda create -n port python=3.9
-conda activate port
-```
-
-**3. Install dependencies:**
 All required packages are listed in `requirements.txt`. You can install them using pip:
 ```bash
 pip install -r requirements.txt
 ```
-*Note: Depending on your CUDA version, you might need to install a specific version of PyTorch. Please refer to the [official PyTorch website](https://pytorch.org/get-started/locally/) for instructions.*
 
 ## 📖Datasets
 
@@ -84,8 +70,3 @@ python port_pipeline_tofu.py.py \
   --forget_set "forget10" \
   --output_dir "results/forget10"
 ```
-```
-
-## License
-
-This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
