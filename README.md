@@ -5,6 +5,11 @@ Official implementation for the paper **"Robust LLM Unlearning via Post Judgment
 ![PoRT Pipeline](resource/PoRT.png)
 *The core pipeline of PoRT, which uses a post-judgment and self-correction mechanism to handle unsafe or ambiguous outputs.*
 
+
+## 🎉 News
+* Our paper has been accepted to **ICLR 2026**!
+* We released the PoRT codebase and adversarial attack datasets.
+
 ## 🚀Core Contributions
 
 *   **A New Robust Unlearning Framework (PoRT):** We introduce a novel, three-stage pipeline (IPC, Post-Judgment, SMT) that moves beyond vulnerable pre-filtering to a more robust post-judgment paradigm.
@@ -70,3 +75,16 @@ python port_pipeline_tofu.py.py \
   --forget_set "forget10" \
   --output_dir "results/forget10"
 ```
+
+## 📑 Citation
+
+
+```bibtex
+@inproceedings{
+chen2026robust,
+title={Robust {LLM} Unlearning via Post Judgment and Multi-round Thinking},
+author={Xinrui Chen and Xu Cao and Jianhao Zhang and Pinlong Zhao and Di Gao and Ou Wu},
+booktitle={The Fourteenth International Conference on Learning Representations},
+year={2026},
+url={https://openreview.net/forum?id=GBTUVO9vkj}
+}
