@@ -70,8 +70,3 @@ python port_pipeline_tofu.py.py \
   --forget_set "forget10" \
   --output_dir "results/forget10"
 ```
-```
-
-## License
-
-This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
